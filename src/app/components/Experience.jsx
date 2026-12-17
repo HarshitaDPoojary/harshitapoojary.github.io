@@ -23,8 +23,9 @@ const EXPERIENCES = [
     date: "Jun 2026 – Present",
     icon: withBase("/images/cvs logo.png"),
     points: [
-      "Engineered an automated Databricks pipeline for standard-template rebate requests, reducing downstream final-processing runs by 30% through automated rate generation, quality checks, and queue-based orchestration.",
-      "Resolved 10+ production defects and cut debugging turnaround by 5% across formulary ingestion, rate generation, and forecast review by tracing failures through Azure Application Insights (KQL), Databricks job logs, and MySQL query plans, and adding unit, functional, and regression test coverage.",
+      "Engineered a queue-driven Databricks/Python pipeline to automate rate generation and quality checks for standard-template rebate requests, eliminating the downstream final-processing run for fully automated requests.",
+      "Developed the backend for Custom Biosimilar, a rebate-forecasting feature for modeling drug utilization shifts, partnering with product and senior engineers on the design flow, by building MySQL data models, recalculation on formulary changes, and validation checks in Python across 3 repositories.",
+      "Remediated 20 defects, including production issues, across ingestion, rate generation, and forecast review by tracing failures through Azure Application Insights (KQL) and Databricks logs and implementing test-driven fixes with regression coverage using Claude Code and GitHub Copilot.",
     ],
   },
   // Internships
